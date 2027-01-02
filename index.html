@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>José Barrientos — 3D Artist for Collectibles & Product Visualization | Remote, CST</title>
+<title>José Cabañas — 3D Artist for Collectibles & Product Visualization | Remote, CST</title>
 <meta name="description" content="Remote 3D artist (CST, UTC−6) for collectibles and product visualization: print-ready sculpts and photoreal renders, delivered without rework. English C1.">
 <meta name="color-scheme" content="dark light">
 <meta property="og:type" content="website">
-<meta property="og:title" content="José Barrientos — 3D Artist for Collectibles & Product Visualization">
+<meta property="og:title" content="José Cabañas — 3D Artist for Collectibles & Product Visualization">
 <meta property="og:description" content="Production-ready collectible sculpts, print preparation and product renders. Remote, CST, English C1.">
 <meta property="og:image" content="https://jpolicromatico.github.io/img/og.jpg">
 <meta property="og:url" content="https://jpolicromatico.github.io/">
@@ -15,8 +15,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
 <script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='dark'}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"José Barrientos","jobTitle":"3D Artist — Collectibles & Product Visualization","url":"https://jpolicromatico.github.io/","email":"jpolicromatico@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Puebla","addressCountry":"MX"},"knowsAbout":["3D sculpting","Product visualization","3D print preparation","Blender","ZBrush","Substance Painter"],"sameAs":["https://www.artstation.com/jpolicromatico","https://www.linkedin.com/in/jpolicromatico/","https://www.instagram.com/jpolicromatico"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"José Cabañas","jobTitle":"3D Artist — Collectibles & Product Visualization","url":"https://jpolicromatico.github.io/","email":"jpolicromatico@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Puebla","addressCountry":"MX"},"knowsAbout":["3D sculpting","Product visualization","3D print preparation","Blender","ZBrush","Substance Painter"],"sameAs":["https://www.artstation.com/jpolicromatico","https://www.linkedin.com/in/jpolicromatico/","https://www.instagram.com/jpolicromatico"]}</script>
 <style>
 :root{color-scheme:dark;--bg:#111110;--fg:#F2EFE8;--mut:#B9B6AE;--line:#2E2D2A;--card:#1B1A18;--ac:#FF6A1A;--on:#1A0B02;--f:Archivo,"Arial Narrow",Arial,sans-serif}
 [data-theme=light]{color-scheme:light;--bg:#F2EFE8;--fg:#141412;--mut:#55524B;--line:#D6D1C5;--card:#E8E3D6;--ac:#E5500A}
@@ -46,6 +47,10 @@ h1 .l:nth-child(2){color:var(--ac)}
 .bento::-webkit-scrollbar{display:none}
 .tile{flex:0 0 72%;aspect-ratio:1;scroll-snap-align:start;border-radius:16px;overflow:hidden;background:var(--card);cursor:zoom-in;transition:transform .2s ease-out;will-change:transform}
 .tile img,.card img{width:100%;height:100%;object-fit:cover}
+.tile-3d{background:#05A9A9;cursor:grab;position:relative}
+.tile-3d model-viewer{display:block;width:100%;height:100%;--poster-color:transparent}
+.tile-3d model-viewer:defined>img{display:none}
+.chip{position:absolute;left:.6rem;bottom:.6rem;background:rgba(0,0,0,.68);color:#fff;font-size:.75rem;padding:.25rem .65rem;border-radius:999px;pointer-events:none}
 .tick{border-block:1px solid var(--line);overflow:hidden;position:relative;margin-top:1rem}
 .tick .r{display:flex;gap:2.5rem;width:max-content;padding:.9rem 0;animation:m 30s linear infinite;font-stretch:75%;font-weight:700;font-size:1.4rem;text-transform:uppercase}
 .tick.p .r{animation-play-state:paused}
@@ -80,7 +85,6 @@ dialog{background:var(--bg);color:var(--fg);border:1px solid var(--line);border-
 dialog::backdrop{background:rgba(0,0,0,.8)}
 #m{display:block}
 #m img{width:100%;max-height:68svh;aspect-ratio:1;object-fit:contain;border-radius:12px;margin:0 auto}
-#m model-viewer{width:100%;height:min(68svh,46rem);border-radius:12px;--poster-color:transparent}
 dialog .row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.75rem}
 dialog .row div{flex:1;min-width:12rem}
 dialog h3{font-size:1.5rem}dialog p{color:var(--mut);font-size:.85rem}
@@ -111,7 +115,7 @@ dialog h3{font-size:1.5rem}dialog p{color:var(--mut);font-size:.85rem}
 <body>
 <a class="skip" href="#work">Skip to work</a>
 <header>
-  <b>José Barrientos</b>
+  <b>José Cabañas</b>
   <nav aria-label="Main">
     <a class="l" href="#work">Work</a><a class="l" href="#services">Services</a><a class="l" href="#contact">Contact</a>
     <a class="ib btn" style="min-height:44px;padding:0 1rem;border-color:var(--line)" href="assets/Jose-Cabanas-3D-Artist-CV.pdf" download>CV</a>
@@ -123,16 +127,16 @@ dialog h3{font-size:1.5rem}dialog p{color:var(--mut);font-size:.85rem}
 <div class="hero" id="hero">
   <div>
     <h1 aria-label="Collectibles × Product"><span class="l" aria-hidden="true">Collect-</span><span class="l" aria-hidden="true">ibles ×</span><span class="l" aria-hidden="true">Product</span></h1>
-    <p class="sub"><strong>José Barrientos — 3D artist for collectibles &amp; product visualization.</strong> I sculpt, model and render production-ready 3D assets, delivered as clean, print-ready files you can manufacture or publish without rework.</p>
+    <p class="sub"><strong>José Cabañas — 3D artist for collectibles &amp; product visualization.</strong> I sculpt, model and render production-ready 3D assets, delivered as clean, print-ready files you can manufacture or publish without rework.</p>
     <div class="cta"><a class="btn s" href="#work">View selected work</a><a class="btn" href="assets/Jose-Cabanas-3D-Artist-CV.pdf" download>Download CV (PDF)</a></div>
   </div>
-  <div class="bento" aria-hidden="true">
-    <div class="tile" data-i="0"><img src="img/reunion.png" alt="" width="1400" height="1400" fetchpriority="high"></div>
-    <div class="tile" data-i="1"><img src="img/dissected.png" alt="" width="1400" height="1400"></div>
-    <div class="tile" data-i="3"><img src="img/fox.jpg" alt="" width="1400" height="1400"></div>
-    <div class="tile" data-i="2"><img src="img/sphere.png" alt="" width="1400" height="1400"></div>
-    <div class="tile" data-i="4"><img src="img/bitel.jpg" alt="" width="768" height="768"></div>
-    <div class="tile" data-i="5"><img src="img/ibex.jpg" alt="" width="1400" height="1400"></div>
+  <div class="bento">
+    <div class="tile tile-3d"><model-viewer id="hv" alt="Interactive 3D model of the Matsuri Fox kitsune mask. Drag to rotate." poster="img/fox.webp" camera-controls disable-zoom touch-action="pan-y" shadow-intensity="1" auto-rotate rotation-per-second="15deg"><img src="img/fox.webp" alt="Matsuri Fox kitsune mask" width="1400" height="1400" fetchpriority="high"></model-viewer><span class="chip" id="ch">Matsuri Fox · interactive 3D</span></div>
+    <div class="tile" data-i="1" aria-hidden="true"><img src="img/dissected.webp" alt="" width="1400" height="1400"></div>
+    <div class="tile" data-i="0" aria-hidden="true"><img src="img/reunion.webp" alt="" width="1400" height="1400"></div>
+    <div class="tile" data-i="2" aria-hidden="true"><img src="img/sphere.webp" alt="" width="1400" height="1400"></div>
+    <div class="tile" data-i="4" aria-hidden="true"><img src="img/bitel.webp" alt="" width="768" height="768"></div>
+    <div class="tile" data-i="5" aria-hidden="true"><img src="img/ibex.webp" alt="" width="1400" height="1400"></div>
   </div>
 </div>
 
@@ -147,16 +151,16 @@ dialog h3{font-size:1.5rem}dialog p{color:var(--mut);font-size:.85rem}
   <h2>Selected work</h2>
   <!-- COMPLETAR: año y una línea de entregable por pieza; añadir a data-meta y a .cap -->
   <div class="cat"><h3>Collectibles</h3><ul class="grid">
-    <li><button class="card" data-i="0" data-title="Wassie Reunion" data-meta="Collectibles · Blender / Cycles"><img src="img/reunion.png" width="1400" height="1400" loading="lazy" alt="Four stylized Wassie collectible characters on orange display podiums: unicorn, anatomical, slime and skeleton versions"><span class="cap"><b>Wassie Reunion</b><i>Blender / Cycles</i></span></button></li>
-    <li><button class="card" data-i="1" data-title="Dissected Wassie" data-meta="Collectibles · Blender / Cycles"><img src="img/dissected.png" width="1400" height="1400" loading="lazy" alt="Red dome-shaped Wassie character with exposed brain, muscles, veins and organs on a coral pedestal, surrounded by pills and hearts"><span class="cap"><b>Dissected Wassie</b><i>Blender / Cycles</i></span></button></li>
+    <li><button class="card" data-i="0" data-title="Wassie Reunion" data-meta="Collectibles · Blender / Cycles"><img src="img/reunion.webp" width="1400" height="1400" loading="lazy" alt="Four stylized Wassie collectible characters on orange display podiums: unicorn, anatomical, slime and skeleton versions"><span class="cap"><b>Wassie Reunion</b><i>Blender / Cycles</i></span></button></li>
+    <li><button class="card" data-i="1" data-title="Dissected Wassie" data-meta="Collectibles · Blender / Cycles"><img src="img/dissected.webp" width="1400" height="1400" loading="lazy" alt="Red dome-shaped Wassie character with exposed brain, muscles, veins and organs on a coral pedestal, surrounded by pills and hearts"><span class="cap"><b>Dissected Wassie</b><i>Blender / Cycles</i></span></button></li>
   </ul></div>
   <div class="cat"><h3>Product Visualization</h3><ul class="grid">
-    <li><button class="card" data-i="2" data-title="Chrome &amp; Brass Sphere Study" data-meta="Product Visualization · Blender / Cycles"><img src="img/sphere.png" width="1400" height="1400" loading="lazy" alt="Polished metallic sphere with a recessed brass-lined opening and a dark slot, lit against a gradient grey background"><span class="cap"><b>Chrome &amp; Brass Sphere Study</b><i>Blender / Cycles</i></span></button></li>
+    <li><button class="card" data-i="2" data-title="Chrome &amp; Brass Sphere Study" data-meta="Product Visualization · Blender / Cycles"><img src="img/sphere.webp" width="1400" height="1400" loading="lazy" alt="Polished metallic sphere with a recessed brass-lined opening and a dark slot, lit against a gradient grey background"><span class="cap"><b>Chrome &amp; Brass Sphere Study</b><i>Blender / Cycles</i></span></button></li>
   </ul></div>
   <div class="cat"><h3>Sculpting</h3><ul class="grid">
-    <li><button class="card" data-i="3" data-glb="assets/Matsuri.glb" data-title="Matsuri Fox" data-meta="Sculpting · ZBrush / Substance Painter"><img src="img/fox.jpg" width="1400" height="1400" loading="lazy" alt="Textured kitsune fox mask in white, red and teal paint with worn edges, on a teal background"><span class="cap"><b>Matsuri Fox</b><i>ZBrush / Substance Painter · 3D view</i></span></button></li>
-    <li><button class="card" data-i="4" data-title="Bitel" data-meta="Sculpting · ZBrush / Maya / Arnold"><img src="img/bitel.jpg" width="768" height="768" loading="lazy" alt="Clay-style render of a detailed beetle-like creature with segmented legs, long antennae and spiked limbs on a white plinth"><span class="cap"><b>Bitel</b><i>ZBrush / Maya / Arnold</i></span></button></li>
-    <li><button class="card" data-i="5" data-title="Ibex Rhyton" data-meta="Sculpting · Substance Painter"><img src="img/ibex.jpg" width="1400" height="1400" loading="lazy" alt="Weathered turquoise and red ibex figure with ridged horns resting beside a spiral-ribbed drinking horn, on a grey background"><span class="cap"><b>Ibex Rhyton</b><i>Substance Painter</i></span></button></li>
+    <li><button class="card" data-i="3" data-title="Matsuri Fox" data-meta="Sculpting · ZBrush / Substance Painter"><img src="img/fox.webp" width="1400" height="1400" loading="lazy" alt="Textured kitsune fox mask in white, red and teal paint with worn edges, on a teal background"><span class="cap"><b>Matsuri Fox</b><i>ZBrush / Substance Painter</i></span></button></li>
+    <li><button class="card" data-i="4" data-title="Bitel" data-meta="Sculpting · ZBrush / Maya / Arnold"><img src="img/bitel.webp" width="768" height="768" loading="lazy" alt="Clay-style render of a detailed beetle-like creature with segmented legs, long antennae and spiked limbs on a white plinth"><span class="cap"><b>Bitel</b><i>ZBrush / Maya / Arnold</i></span></button></li>
+    <li><button class="card" data-i="5" data-title="Ibex Rhyton" data-meta="Sculpting · Substance Painter"><img src="img/ibex.webp" width="1400" height="1400" loading="lazy" alt="Weathered turquoise and red ibex figure with ridged horns resting beside a spiral-ribbed drinking horn, on a grey background"><span class="cap"><b>Ibex Rhyton</b><i>Substance Painter</i></span></button></li>
   </ul></div>
 </div></section>
 
@@ -175,7 +179,7 @@ dialog h3{font-size:1.5rem}dialog p{color:var(--mut);font-size:.85rem}
 
 <section class="about" style="border-top:1px solid var(--line)"><div class="wrap">
   <h2>About</h2>
-  <p>I’m José Barrientos, a 3D artist based in Puebla, Mexico, working remotely with international teams. My specialty is the overlap most generalists don’t cover: collectible sculpting, product visualization and print preparation — watertight meshes, exact scale, and renders that match the physical object.</p>
+  <p>I’m José Cabañas, a 3D artist based in Puebla, Mexico, working remotely with international teams. My specialty is the overlap most generalists don’t cover: collectible sculpting, product visualization and print preparation — watertight meshes, exact scale, and renders that match the physical object.</p>
   <!-- COMPLETAR: años de experiencia y tipo de clientes/industria -->
   <dl><dt>Tools</dt><dd>Blender · ZBrush · Substance Painter · Maya · Unity · Cycles · Arnold</dd>
   <dt>Time zone</dt><dd>CST (UTC−6), full overlap with US Central and Eastern hours</dd>
@@ -192,13 +196,12 @@ dialog h3{font-size:1.5rem}dialog p{color:var(--mut);font-size:.85rem}
 </div></section>
 </main>
 
-<footer><div class="wrap">© 2026 José Barrientos · Puebla, Mexico (CST, UTC−6) · <a href="mailto:jpolicromatico@gmail.com">jpolicromatico@gmail.com</a></div></footer>
+<footer><div class="wrap">© 2026 José Cabañas · Puebla, Mexico (CST, UTC−6) · <a href="mailto:jpolicromatico@gmail.com">jpolicromatico@gmail.com</a></div></footer>
 <div class="bar"><a class="btn s" href="mailto:jpolicromatico@gmail.com">Email me</a></div>
 
 <dialog id="lb" aria-labelledby="lt">
   <div id="m"></div>
   <div class="row"><div><h3 id="lt"></h3><p id="lm"></p></div>
-  <button class="ib" id="g3" type="button" hidden>View in 3D (9 MB)</button>
   <button class="ib" id="cl" type="button">Close</button></div>
 </dialog>
 
@@ -214,35 +217,10 @@ if(!R){
  function k(){q=0;var s=Math.min(scrollY/innerHeight,1);ls.forEach(function(l){l.style.setProperty('--w',62+s*38)})}
  addEventListener('scroll',function(){q||(q=requestAnimationFrame(k))},{passive:true});
  h.addEventListener('pointermove',function(e){var x=e.clientX/innerWidth;ls.forEach(function(l,i){l.style.setProperty('--g',Math.round(450+Math.abs(Math.sin((x*2+i*.35)*Math.PI/2))*450))})});
- d.querySelectorAll('.tile,.card').forEach(function(t){
+ d.querySelectorAll('.tile[data-i],.card').forEach(function(t){
   t.addEventListener('pointermove',function(e){var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform='perspective(700px) rotateX('+(-y*9)+'deg) rotateY('+(x*9)+'deg) scale(1.02)'});
   ['pointerleave','pointercancel','pointerup'].forEach(function(n){t.addEventListener(n,function(){t.style.transform=''})});
  });
 }
-var lb=d.getElementById('lb'),m=d.getElementById('m'),g3=d.getElementById('g3'),cur=null,mvReady=false;
-function fill(c){var i=c.querySelector('img').cloneNode();i.removeAttribute('loading');m.replaceChildren(i);d.getElementById('lt').textContent=c.dataset.title;d.getElementById('lm').textContent=c.dataset.meta;g3.hidden=!c.dataset.glb;g3.textContent='View in 3D (9 MB)'}
-function open(c){
- cur=c;var src=c.querySelector('img'),go=function(){src.style.viewTransitionName='';fill(c);m.firstChild.style.viewTransitionName='piece';lb.showModal()};
- if(d.startViewTransition&&!R){src.style.viewTransitionName='piece';d.startViewTransition(go)}else go();
-}
-function close(){
- var c=cur,done=function(){if(m.firstChild)m.firstChild.style.viewTransitionName='';lb.close();if(c){c.querySelector('img').style.viewTransitionName=''}};
- if(d.startViewTransition&&!R&&c&&m.firstElementChild&&m.firstElementChild.tagName==='IMG'){c.querySelector('img').style.viewTransitionName='piece';m.firstChild.style.viewTransitionName='';d.startViewTransition(done)}else done();
-}
-d.querySelectorAll('.card').forEach(function(c){c.addEventListener('click',function(){open(c)})});
-d.querySelectorAll('.tile').forEach(function(t){t.addEventListener('click',function(){var c=d.querySelector('.card[data-i="'+t.dataset.i+'"]');if(c)open(c)})});
-d.getElementById('cl').addEventListener('click',close);
-lb.addEventListener('click',function(e){if(e.target===lb)close()});
-lb.addEventListener('close',function(){m.replaceChildren();if(cur)cur.focus()});
-g3.addEventListener('click',function(){
- if(!cur)return;g3.textContent='Loading 3D…';
- function show(){var v=d.createElement('model-viewer');v.setAttribute('src',cur.dataset.glb);v.setAttribute('alt',cur.querySelector('img').alt+' (interactive 3D model)');v.setAttribute('camera-controls','');v.setAttribute('touch-action','pan-y');v.setAttribute('shadow-intensity','1');if(!R)v.setAttribute('auto-rotate','');m.replaceChildren(v);g3.hidden=true}
- if(mvReady||customElements.get('model-viewer'))return show();
- var s=d.createElement('script');s.type='module';s.src='https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js';
- s.onload=function(){mvReady=true;customElements.whenDefined('model-viewer').then(show)};
- s.onerror=function(){g3.textContent='3D unavailable — showing image'};d.head.appendChild(s);
-});
-})();
-</script>
-</body>
-</html>
+var lb=d.getElementById('lb'),m=d.getElementById('m'),cur=null;
+function fill(c){var i=c.querySelector('img').cloneNode();i.removeAttribute('loading');m.replaceChildren(i);d.getElementById('lt').textContent=c.dataset.title;d.getElementById('lm').textContent=c.data
